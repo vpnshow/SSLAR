@@ -7,7 +7,7 @@
 > [!NOTE]
 > **30 秒看懂 SSLAR**
 >
-> [访问官网](https://eoht.net/serve/airport/sslar) · [查看套餐与优惠](#sslar-vpn-plans) · [查看历史截图](#sslar-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/sslar" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#sslar-vpn-plans) · [查看历史截图](#sslar-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **最低门槛**：Basic 套餐 100GB 月付 ¥17，年付 ¥163。
 > - **核心特点**：页面列有 IEPL、BGP 以及 Shadowsocks / VLESS 协议选择。
