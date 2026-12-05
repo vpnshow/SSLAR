@@ -1,6 +1,6 @@
 <a id="sslar-vpn-review"></a>
 
-# SSLAR VPN官网注册地址｜真实测速｜价格与套餐详解
+# SSLAR机场VPN评测：官网入口、套餐价格与历史测速
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/sslar) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
@@ -9,12 +9,12 @@
 >
 > <a href="https://eoht.net/serve/airport/sslar" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#sslar-vpn-plans) · [查看历史截图](#sslar-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> - **最低门槛**：Basic 套餐 100GB 月付 ¥17，年付 ¥163。
+> - **入门方案**：Basic 每月提供 100GB，月付 ¥17 或年付 ¥163。
 > - **核心特点**：页面列有 IEPL、BGP 以及 Shadowsocks / VLESS 协议选择。
-> - **优惠与证据**：页面列有 8 折码，并保留历史流媒体、晚高峰、Google 与 YouTube 测试截图。
+> - **年付优惠**：`ko3eTt0w` 在年付标价上再打 8 折。Basic 用码后 ¥130.40/年，仍为 100GB/月。
 >
 
-SSLAR 是使用 IEPL/BGP 线路的机场订阅服务，常见叫法包括“SSLAR VPN”“SSLAR 梯子”和“SSLAR 机场”。选择时可先看套餐包含的代理节点与协议；本页还保留历史解锁和测速截图，但截图只能反映记录当时的情况。
+SSLAR机场采用 IEPL 专线与 BGP 中转，套餐流量从 100GB/月到 300GB/月。本文收录的是 2025 年的节点测速及流媒体解锁记录，可结合当时的节点、地区和测试环境阅读。
 
 <a id="sslar-official-website"></a>
 
@@ -40,7 +40,7 @@ SSLAR 是使用 IEPL/BGP 线路的机场订阅服务，常见叫法包括“SSLA
 - 历史截图记录过节点测速与 YouTube 播放，当前表现需以实际网络测试为准；
 - 页面列有 Netflix、Disney+、ChatGPT、TikTok 等平台支持；
 - 自适应 Shadowsocks / VLESS 协议，无需手动切换；
-- 提供 Windows、macOS、Android 专属客户端，登录即可使用，新手也能快速上手；
+- Windows、macOS、Android 可使用专属客户端登录。使用通用订阅时，可[按设备查看兼容客户端和订阅导入教程](https://eoht.net/serve/antiwall/summary)。
 - 页面列有工单、在线客服、Telegram 群组和远程桌面协助渠道。
 
 <a id="sslar-vpn-plans"></a>
@@ -52,7 +52,7 @@ SSLAR 是使用 IEPL/BGP 线路的机场订阅服务，常见叫法包括“SSLA
 > [!TIP]
 >
 > - **8折优惠码**：`ko3eTt0w`
-> - 季付**9**折/年付**8**折，配合优惠码后的实时价格以结算页为准
+> - **周期优惠**：季付 9 折、年付 8 折。表中年付价已含周期优惠，适用套餐输入 `ko3eTt0w` 可在年付价上再打 8 折。
 > - **新手建议**：轻度使用选 **Basic**，日常流媒体与 AI 工具推荐 **Standard / Premium**。
 >
 
@@ -103,7 +103,7 @@ SSLAR 是使用 IEPL/BGP 线路的机场订阅服务，常见叫法包括“SSLA
 
 Basic、Standard 与 Premium 每月分别提供 100GB、200GB 和 300GB，月付价格为 ¥17、¥28 和 ¥36。可以先按近一个月实际用量选择，并在结算页核对折扣后的价格。
 
-想比较其他 IEPL 方案，可查看[二猫云](https://eoht.net/serve/airport/2mao)和[速界](https://eoht.net/serve/airport/sujie)；还可继续阅读[线路选择指南](https://eoht.net/serve/routes/selection)、[流媒体观影指南](https://eoht.net/streaming/summary)、[AI 使用指南](https://eoht.net/ai/summary)及[客户端教程汇总](https://eoht.net/serve/antiwall/summary)。
+想比较其他 IEPL 方案，可查看[二猫云](https://eoht.net/serve/airport/2mao)和[速界](https://eoht.net/serve/airport/sujie)；还可继续阅读[线路选择指南](https://eoht.net/serve/routes/selection)、[流媒体观影指南](https://eoht.net/streaming/summary)及[AI 使用指南](https://eoht.net/ai/summary)。
 
 [立即购买 SSLAR 套餐](https://eoht.net/serve/airport/sslar)
 
